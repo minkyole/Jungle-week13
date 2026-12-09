@@ -1,1 +1,69 @@
-# Techlab4_Week07_Team1
+<div align="center">
+
+# 🧲 Week 13 · Physics Asset 에디터 · PhysX
+
+**래그돌용 물리 에셋 편집기**
+
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
+![DirectX 11](https://img.shields.io/badge/DirectX_11-107C10?style=for-the-badge&logo=xbox&logoColor=white)
+![HLSL](https://img.shields.io/badge/HLSL-5E5E5E?style=for-the-badge)
+![ImGui](https://img.shields.io/badge/ImGui-1E1E1E?style=for-the-badge)
+![PhysX](https://img.shields.io/badge/PhysX-76B900?style=for-the-badge&logo=nvidia&logoColor=white)
+
+*크래프톤 정글 게임테크랩 4기 · 13주차 · 팀 프로젝트*
+
+</div>
+
+---
+
+## 📖 소개
+
+PhysX를 붙이고, 스켈레톤에 물리 바디와 조인트를 만드는 Physics Asset 에디터를 만들었습니다. 저는 **Physics Asset 에디터 전반과 물리 디버그 드로우**를 맡았습니다.
+
+## 🙋 내가 맡은 부분
+
+| | 기능 | 내용 |
+|:---:|---|---|
+| 🦴 | **Physics Asset 에디터** | Skeleton Tree · Graph · Details 패널, 바디 · Shape · Constraint 추가 · 삭제, 기즈모 편집, Simulate, 저장 · 열기 |
+| 📐 | **디버그 드로우** | Physics Body, Constraint 제한(반투명 면 · Dial · 좌표축), LineBatcher |
+| 🎮 | **게임플레이** | SweepSingle을 PhysX 씬 쿼리로 전환, 물리 시연 씬 |
+
+> 📂 **주요 파일:** `PhysicsAssetEditor.*`, `PhysicsDebugDraw.*`, `PhysicsAssetTreePanel.*`
+
+## 🔁 동작 흐름
+
+```mermaid
+flowchart LR
+    A[Skeleton Tree] --> B[본에 바디 생성]
+    B --> C[Shape 추가]
+    B --> D[Constraint 연결]
+    C --> E[기즈모 · Details 편집]
+    D --> E
+    E --> F[디버그 드로우로 확인]
+    E --> G[Simulate · PhysX]
+    E --> H[Physics Asset 저장]
+```
+
+## 🚀 빌드 및 실행
+
+```bat
+SlnGenerator.bat
+```
+
+생성된 `Hitori.slnx`를 Visual Studio 2022로 열고 빌드합니다. (Windows · x64)
+
+## 👥 팀
+
+| 팀원 | 내 커밋 |
+|---|:---:|
+| tiresomenist, minkyole, Seokwon-Park, kimpro4214 | 26개 (merge 제외) |
+
+> 🏷️ 최종 제출본: [v1.0](https://github.com/minkyole/Jungle-week13/releases/tag/v1.0)
+
+---
+
+<div align="center">
+
+[📚 전체 주차 보기 · Jungle-TechLab](https://github.com/minkyole/Jungle-TechLab)
+
+</div>
