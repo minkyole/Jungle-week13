@@ -33,6 +33,7 @@ PhysX를 붙이고, 스켈레톤에 물리 바디와 조인트를 만드는 Phys
 ## 🔁 동작 흐름
 
 ```mermaid
+%%{init: {"flowchart": {"htmlLabels": false}} }%%
 flowchart LR
     A[Skeleton Tree] --> B[본에 바디 생성]
     B --> C[Shape 추가]
