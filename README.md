@@ -34,7 +34,7 @@ PhysX를 붙이고, 스켈레톤에 물리 바디와 조인트를 만드는 Phys
 
 ```mermaid
 %%{init: {"flowchart": {"htmlLabels": false}} }%%
-flowchart LR
+flowchart TD
     A[Skeleton Tree] --> B[본에 바디 생성]
     B --> C[Shape 추가]
     B --> D[Constraint 연결]
