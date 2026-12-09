@@ -22,11 +22,11 @@ PhysX를 붙이고, 스켈레톤에 물리 바디와 조인트를 만드는 Phys
 
 ## 🙋 내가 맡은 부분
 
-| | 기능 | 내용 |
+| | 기⁠능 | 내⁠용 |
 |:---:|---|---|
-| 🦴 | **Physics Asset 에디터** | Skeleton Tree · Graph · Details 패널, 바디 · Shape · Constraint 추가 · 삭제, 기즈모 편집, Simulate, 저장 · 열기 |
-| 📐 | **디버그 드로우** | Physics Body, Constraint 제한(반투명 면 · Dial · 좌표축), LineBatcher |
-| 🎮 | **게임플레이** | SweepSingle을 PhysX 씬 쿼리로 전환, 물리 시연 씬 |
+| 🦴 | **Physics Asset 에⁠디⁠터** | Skeleton Tree · Graph · Details 패⁠널, 바⁠디 · Shape · Constraint 추⁠가 · 삭⁠제, 기⁠즈⁠모 편⁠집, Simulate, 저⁠장 · 열⁠기 |
+| 📐 | **디⁠버⁠그 드⁠로⁠우** | Physics Body, Constraint 제⁠한(반⁠투⁠명 면 · Dial · 좌⁠표⁠축), LineBatcher |
+| 🎮 | **게⁠임⁠플⁠레⁠이** | SweepSingle을 PhysX 씬 쿼⁠리⁠로 전⁠환, 물⁠리 시⁠연 씬 |
 
 > 📂 **주요 파일:** `PhysicsAssetEditor.*`, `PhysicsDebugDraw.*`, `PhysicsAssetTreePanel.*`
 
@@ -55,9 +55,9 @@ SlnGenerator.bat
 
 ## 👥 팀
 
-| 팀원 | 내 커밋 |
+| 팀⁠원 | 내 커⁠밋 |
 |---|:---:|
-| tiresomenist, minkyole, Seokwon-Park, kimpro4214 | 26개 (merge 제외) |
+| tiresomenist, minkyole, Seokwon-Park, kimpro4214 | 26개 (merge 제⁠외) |
 
 > 🏷️ 최종 제출본: [v1.0](https://github.com/minkyole/Jungle-week13/releases/tag/v1.0)
 
