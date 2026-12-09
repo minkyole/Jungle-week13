@@ -37,12 +37,12 @@ PhysX를 붙이고, 스켈레톤에 물리 바디와 조인트를 만드는 Phys
 flowchart TD
     A[Skeleton Tree] --> B[본에 바디 생성]
     B --> C[Shape 추가]
-    B --> D[Constraint 연결]
-    C --> E[기즈모 · Details 편집]
+    B --> D[Constraint<br/>연결]
+    C --> E[기즈모 ·<br/>Details 편집]
     D --> E
-    E --> F[디버그 드로우로 확인]
-    E --> G[Simulate · PhysX]
-    E --> H[Physics Asset 저장]
+    E --> F[디버그<br/>드로우로 확인]
+    E --> G[Simulate ·<br/>PhysX]
+    E --> H[Physics Asset<br/>저장]
 ```
 
 ## 🚀 빌드 및 실행
